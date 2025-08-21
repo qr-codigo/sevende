@@ -316,9 +316,12 @@ letter-spacing: 2px;
 .btnComoLlegar:hover{
   text-decoration: none;
   background-color: transparent; 
-  font-family: 'Cantata One', serif; 
-  font-size: 11px;
-  color:#CC8B88;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 15px;
+  color:#3b2d2c;
   height: 45px;
   letter-spacing: 2px;
 
@@ -326,7 +329,7 @@ letter-spacing: 2px;
   border-bottom: 2px solid ;
   border-right: 2px solid ;
   border-left: 2px solid ;
-  border-color: #CC8B88;
+  border-color: #3b2d2c;
 }
 
 .cuerpo{
@@ -661,7 +664,7 @@ margin:auto;
 .modal {
   display: none;
   position: fixed;
-  z-index: 1;
+  z-index: 9999;
   padding-top: 100px;
   left: 0;
   top: 0;
@@ -789,7 +792,7 @@ img.hover-shadow {
   height:50px;
   
   right:20px;
-    bottom:110px;
+    bottom:95px;
   background-color:#25d366;
   color:#FFF;
   border-radius:50px;
